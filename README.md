@@ -61,9 +61,9 @@
 ### ✍️ 最近写的
 
 <!-- BLOG-POST-LIST:START -->
+- [Voice AI 与 Voice Agent：图解入门指南（译）](https://www.asterh.me/posts/voice-ai-and-voice-agents-primer-zh)
 - [2026 年 11 月 Voice 模型对比（11.16—11.29）](https://www.asterh.me/posts/voice-model-comparison-20261129)
 - [Voice Agent 实践与落地（五）：让 AI 当测试用户，给语音 Agent 跑评测](https://www.asterh.me/posts/voice-agent-practice-04-testing-and-evaluation)
-- [Voice Agent 实践与落地（四）：工具调用超时，怎样重试才不会重复写入？](https://www.asterh.me/posts/voice-agent-practice-04-write-once)
 <!-- BLOG-POST-LIST:END -->
 
 [更多文章 →](https://www.asterh.me/posts)
