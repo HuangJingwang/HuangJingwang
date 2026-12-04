@@ -61,9 +61,9 @@
 ### ✍️ 最近写的
 
 <!-- BLOG-POST-LIST:START -->
+- [WebSocket 实时网关全链路性能优化与多节点治理实践](https://www.asterh.me/posts/websocket-gateway-overhaul)
 - [Voice AI 与 Voice Agent：图解入门指南（译）](https://www.asterh.me/posts/voice-ai-and-voice-agents-primer-zh)
 - [2026 年 11 月 Voice 模型对比（11.16—11.29）](https://www.asterh.me/posts/voice-model-comparison-20261129)
-- [Voice Agent 实践与落地（五）：让 AI 当测试用户，给语音 Agent 跑评测](https://www.asterh.me/posts/voice-agent-practice-04-testing-and-evaluation)
 <!-- BLOG-POST-LIST:END -->
 
 [更多文章 →](https://www.asterh.me/posts)
