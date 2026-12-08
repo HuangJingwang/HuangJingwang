@@ -2,14 +2,14 @@
   <img src="./assets/voice-lab.png" width="100%" alt="像素风语音实验室：戴耳机的小猫、麦克风、电脑与机器人，在夜色里搭建 Voice Agent" />
 </p>
 
-<h3 align="center">Hi, I'm Sincerelyplz 👋</h3>
+<h3 align="center">Hi, I'm Sincerelyplz (Aster.H) 👋</h3>
 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/intro-dark-still.svg" />
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/intro-still.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg" />
-    <img src="./assets/intro.svg" width="550" alt="Exploring Voice Agents · Building with Pipecat & MCP · Code, experiment, write." />
+    <img src="./assets/intro.svg" width="550" alt="Building Voice Agents · Realtime AI · Backend · MCP · Code, experiment, write." />
   </picture>
 </p>
 
@@ -19,18 +19,18 @@
   <a href="https://github.com/HuangJingwang/practical-tech-writing">✍️ 技术写作</a>
 </p>
 
-我在用 **Pipecat** 做语音会议助手。语音对话、投屏理解、MCP 工具调用，开发过程记在博客里。
+最近在把语音会议助手从原型做到可落地：实时语音链路、记忆管理、工具调用可靠性与自动评测，也会顺手记录后端性能治理和模型观察。
 
 ### 🎙️ Voice Agent
 
-- 接入 Agora 的音频，处理语音识别、回复和打断。
-- 读取会议投屏，通过 MCP 调用业务工具。
-- 用 RAG 查找相关资料，生成的任务和文档由人确认。
+- 接入 Agora 音频与会议投屏，基于 Pipecat 拆解唤醒、打断和多轮实时语音链路。
+- 前后台分离与记忆管理，配合 MCP 工具调用超时幂等，避免重复写入。
+- 用 RAG / OKF 检索会议资料，并用 AI 模拟测试用户持续跑语音评测。
 
-📖 **[Pipecat：我的 Voice Agent 实践](https://www.asterh.me/posts/juejin-7680833071233531938)**<br />
-从 Agora 接入到语音对话、投屏理解和工具调用，记录一个会议助手 MVP 的实现过程。
+📖 **[Voice Agent 实践与落地（系列 5 篇）](https://www.asterh.me/series/voice-agent-%E5%AE%9E%E8%B7%B5%E4%B8%8E%E8%90%BD%E5%9C%B0)**<br />
+从模型接入、实时链路、前后台记忆管理，到工具调用防重和 AI 模拟用户评测的完整实践记录。
 
-[会议交互：Tana 带来的启发](https://www.asterh.me/posts/juejin-7679977795863937064) · [知识检索：从 RAG 到 OKF 0.2](https://www.asterh.me/posts/rag-to-okf-02-part-1)
+[Voice 模型双周对比](https://www.asterh.me/series/voice-%E6%A8%A1%E5%9E%8B%E5%8F%8C%E5%91%A8%E5%AF%B9%E6%AF%94) · [知识检索：从 RAG 到 OKF 0.2](https://www.asterh.me/series/%E4%BB%8E-rag-%E5%88%B0-okf-0-2) · [早期原型：Pipecat 实践](https://www.asterh.me/posts/juejin-7680833071233531938)
 
 ### 🧰 常用工具
 
@@ -41,20 +41,22 @@
   <img src="./assets/icons/kotlin.svg" width="38" height="38" alt="Kotlin" title="Kotlin" />
 </p>
 
-<sub>Python · Java · TypeScript · Kotlin / 最近的关键词：Pipecat、MCP、RAG</sub>
+<sub>Python · Java · TypeScript · Kotlin / 最近的关键词：Voice Agent、Pipecat、MCP、RAG、实时网关</sub>
 
 ### 🧪 一些实验和小工具
 
+- **[Aster](https://github.com/HuangJingwang/aster)**，仓库驱动的个人博客平台，用 Git 管理文章、项目记录与刷题日记。
+- **[Practical Tech Writing](https://github.com/HuangJingwang/practical-tech-writing)**，口语自然、有事实依据、减少 AI 味的中文技术写作 Skill。
 - **[RAG Knowledge Lab](https://github.com/HuangJingwang/rag-knowledge-lab)**，把原文、Chunk、向量检索与知识图谱摊开来看。
-- **[ChatBot MCP](https://github.com/HuangJingwang/ChatBot-MCP)**，给聊天机器人接上外部服务和工具。
-- **[Change Crew](https://github.com/HuangJingwang/change-crew)**，用于 Codex 和编码 Agent 的多智能体协作。
+- **[Easy Yapi · Micronaut](https://github.com/HuangJingwang/easy-yapi-micronaut)**，为 easy-yapi 增加 Micronaut 注解识别与 JDK 21 支持。
 
 <details>
 <summary>展开其他项目</summary>
 
+- **[Change Crew](https://github.com/HuangJingwang/change-crew)**，用于 Codex 和编码 Agent 的多智能体协作。
 - **[Executable DDD](https://github.com/HuangJingwang/executable-ddd)**，把 DDD 边界落到 Java 代码、测试和可执行约束。
-- **[Easy Yapi · Micronaut](https://github.com/HuangJingwang/easy-yapi-micronaut)**，为 easy-yapi 增加 Micronaut 注解识别与 JDK 21 支持。
 - **[BrushUp](https://github.com/HuangJingwang/brushup)**，刷题同步、间隔复习与 AI 代码分析。
+- **[ChatBot MCP](https://github.com/HuangJingwang/ChatBot-MCP)**，给聊天机器人接上外部服务和工具。
 
 </details>
 
@@ -93,6 +95,4 @@
 ---
 
 **[Aster.H](https://www.asterh.me/)**，我的博客，记技术、项目和日常。<br />
-**[Practical Tech Writing](https://github.com/HuangJingwang/practical-tech-writing)**，把技术实践写清楚的中文写作 Skill。
-
 <sub>好奇的东西，写个 demo 看看。🐾</sub>
