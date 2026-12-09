@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1166" height="184"><desc>Generated with pacman-contribution-graph on Tue Dec 08 2026 18:52:11 GMT+0000 (Coordinated Universal Time)</desc><metadata>
+<svg xmlns="http://www.w3.org/2000/svg" width="1166" height="184"><desc>Generated with pacman-contribution-graph on Wed Dec 09 2026 11:45:46 GMT+0000 (Coordinated Universal Time)</desc><metadata>
 		<info>
-			<frames>430</frames>
+			<frames>389</frames>
 			<frameRate>5</frameRate>
-			<durationMs>86000</durationMs>
-			<generatedOn>2026-12-08T18:52:11.201Z</generatedOn>
+			<durationMs>77800</durationMs>
+			<generatedOn>2026-12-09T11:45:46.769Z</generatedOn>
 		</info>
 	</metadata><rect width="100%" height="100%" fill="#ffffff" /><defs>
                 <symbol id="ghost-blinky-up" viewBox="0 0 20 20">
@@ -487,8 +487,8 @@
 				</use><use href="#ghost-blinky-down" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-blinky-left" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-blinky-right" width="20" height="20" visibility="hidden">
-				</use><use href="#ghost-inky-up" width="20" height="20" visibility="visible">
-				</use><use href="#ghost-inky-down" width="20" height="20" visibility="hidden">
+				</use><use href="#ghost-inky-up" width="20" height="20" visibility="hidden">
+				</use><use href="#ghost-inky-down" width="20" height="20" visibility="visible">
 				</use><use href="#ghost-inky-left" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-inky-right" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-pinky-up" width="20" height="20" visibility="hidden">
@@ -539,10 +539,10 @@
 				</use><use href="#ghost-pinky-down" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-pinky-left" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-pinky-right" width="20" height="20" visibility="hidden">
-				</use><use href="#ghost-clyde-up" width="20" height="20" visibility="visible">
+				</use><use href="#ghost-clyde-up" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-clyde-down" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-clyde-left" width="20" height="20" visibility="hidden">
-				</use><use href="#ghost-clyde-right" width="20" height="20" visibility="hidden">
+				</use><use href="#ghost-clyde-right" width="20" height="20" visibility="visible">
 				</use><use href="#ghost-eyes-up" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-eyes-down" width="20" height="20" visibility="hidden">
 				</use><use href="#ghost-eyes-left" width="20" height="20" visibility="hidden">
