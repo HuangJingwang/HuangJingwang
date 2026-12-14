@@ -63,9 +63,9 @@
 ### ✍️ 最近写的
 
 <!-- BLOG-POST-LIST:START -->
+- [Mina Agent 架构设计 · 从多路输入流到可控输出流](https://www.asterh.me/posts/mina-agent-architecture)
 - [2026 年 12 月 Voice 模型对比（11.30—12.13）](https://www.asterh.me/posts/voice-model-comparison-20261213)
 - [WebSocket 实时网关全链路性能优化与多节点治理实践](https://www.asterh.me/posts/websocket-gateway-overhaul)
-- [Voice AI 与 Voice Agent：图解入门指南（译）](https://www.asterh.me/posts/voice-ai-and-voice-agents-primer-zh)
 <!-- BLOG-POST-LIST:END -->
 
 [更多文章 →](https://www.asterh.me/posts)
