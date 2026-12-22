@@ -63,9 +63,9 @@
 ### ✍️ 最近写的
 
 <!-- BLOG-POST-LIST:START -->
+- [AI 会议探索-让 Mina 看懂共享屏幕，定时截个图不就行了？](https://www.asterh.me/posts/video-collector-architecture)
 - [Mina Agent 架构设计 · 从多路输入流到可控输出流](https://www.asterh.me/posts/mina-agent-architecture)
 - [2026 年 12 月 Voice 模型对比（11.30—12.13）](https://www.asterh.me/posts/voice-model-comparison-20261213)
-- [WebSocket 实时网关全链路性能优化与多节点治理实践](https://www.asterh.me/posts/websocket-gateway-overhaul)
 <!-- BLOG-POST-LIST:END -->
 
 [更多文章 →](https://www.asterh.me/posts)
