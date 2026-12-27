@@ -63,9 +63,9 @@
 ### ✍️ 最近写的
 
 <!-- BLOG-POST-LIST:START -->
+- [2026 年 12 月 Voice 模型对比（12.14—12.27）](https://www.asterh.me/posts/voice-model-comparison-20261227)
+- [Agentic Self-Heal Harness](https://www.asterh.me/projects/agentic-self-heal-harness)
 - [AI 会议探索-让 Mina 看懂共享屏幕，定时截个图不就行了？](https://www.asterh.me/posts/video-collector-architecture)
-- [Mina Agent 架构设计 · 从多路输入流到可控输出流](https://www.asterh.me/posts/mina-agent-architecture)
-- [2026 年 12 月 Voice 模型对比（11.30—12.13）](https://www.asterh.me/posts/voice-model-comparison-20261213)
 <!-- BLOG-POST-LIST:END -->
 
 [更多文章 →](https://www.asterh.me/posts)
