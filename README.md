@@ -63,9 +63,9 @@
 ### ✍️ 最近写的
 
 <!-- BLOG-POST-LIST:START -->
+- [个人知识编译引擎 · 从散落笔记到离线图谱](https://www.asterh.me/posts/personal-llm-wiki-design)
+- [Agent 自愈框架设计 · 从盲目重试到可控闭环](https://www.asterh.me/posts/agentic-self-heal-harness-design)
 - [2026 年 12 月 Voice 模型对比（12.14—12.27）](https://www.asterh.me/posts/voice-model-comparison-20261227)
-- [Agentic Self-Heal Harness](https://www.asterh.me/projects/agentic-self-heal-harness)
-- [AI 会议探索-让 Mina 看懂共享屏幕，定时截个图不就行了？](https://www.asterh.me/posts/video-collector-architecture)
 <!-- BLOG-POST-LIST:END -->
 
 [更多文章 →](https://www.asterh.me/posts)
